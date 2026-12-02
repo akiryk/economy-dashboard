@@ -13,7 +13,7 @@
   "transformation": "Provider-published monthly average of business-day discount rates",
   "sourceName": "Board of Governors of the Federal Reserve System via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/TB3MS",
-  "retrievedAt": "2026-11-03",
+  "retrievedAt": "2026-12-02",
   "observations": [
     {
       "date": "1934-01-01",
@@ -4470,6 +4470,10 @@
     {
       "date": "2026-10-01",
       "value": 4.05
+    },
+    {
+      "date": "2026-11-01",
+      "value": 4.12
     }
   ]
 }
