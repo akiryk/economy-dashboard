@@ -13,7 +13,7 @@
   "transformation": "Published index level; monthly history from January 1978 plus the official current release; no smoothing or interpolation",
   "sourceName": "University of Michigan, Survey Research Center, Surveys of Consumers ©",
   "sourceUrl": "https://www.sca.isr.umich.edu/tables.html",
-  "retrievedAt": "2026-11-20",
+  "retrievedAt": "2026-12-04",
   "observations": [
     {
       "date": "1978-01-01",
@@ -2362,9 +2362,13 @@
     {
       "date": "2026-11-01",
       "value": 51.5
+    },
+    {
+      "date": "2026-12-01",
+      "value": 55.7
     }
   ],
-  "publicationStatus": "final",
+  "publicationStatus": "preliminary",
   "sources": [
     {
       "provider": "University of Michigan",
