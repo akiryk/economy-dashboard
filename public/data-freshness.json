@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:02:19.137Z",
+  "generatedAt": "2026-12-08T21:27:49.233Z",
   "datasets": [
     {
       "datasetId": "core-goods-pce-inflation",
@@ -19,11 +19,6 @@
     },
     {
       "datasetId": "food-cpi-inflation",
-      "state": "failure",
-      "message": "The latest automatic update failed; the last successfully validated observation is shown."
-    },
-    {
-      "datasetId": "headline-pce-inflation",
       "state": "failure",
       "message": "The latest automatic update failed; the last successfully validated observation is shown."
     },

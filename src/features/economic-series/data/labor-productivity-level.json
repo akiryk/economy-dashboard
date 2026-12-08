@@ -13,7 +13,7 @@
   "transformation": "Published level, normalized to 100 at the selected-range start for display",
   "sourceName": "U.S. Bureau of Labor Statistics via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/OPHNFB",
-  "retrievedAt": "2026-11-05",
+  "retrievedAt": "2026-12-08",
   "observations": [
     {
       "date": "1947-01-01",
@@ -1289,7 +1289,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 121.922
+      "value": 122.317
     }
   ]
 }

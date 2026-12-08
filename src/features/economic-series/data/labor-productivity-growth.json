@@ -13,7 +13,7 @@
   "transformation": "Percent change from year ago, calculated by the application",
   "sourceName": "U.S. Bureau of Labor Statistics via FRED; growth calculated by the application",
   "sourceUrl": "https://fred.stlouisfed.org/series/OPHNFB",
-  "retrievedAt": "2026-11-05",
+  "retrievedAt": "2026-12-08",
   "observations": [
     {
       "date": "1948-01-01",
@@ -1273,7 +1273,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 2.057523605437628
+      "value": 2.388167146588094
     }
   ]
 }
