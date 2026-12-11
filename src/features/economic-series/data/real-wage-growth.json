@@ -13,7 +13,7 @@
   "transformation": "Exact year-over-year wage growth deflated by headline CPI, calculated by the application",
   "sourceName": "U.S. Bureau of Labor Statistics wage and CPI data via FRED; real growth calculated by the application",
   "sourceUrl": "https://fred.stlouisfed.org/series/CES0500000003",
-  "retrievedAt": "2026-12-04",
+  "retrievedAt": "2026-12-11",
   "observations": [
     {
       "date": "2007-03-01",
@@ -958,6 +958,10 @@
     {
       "date": "2026-10-01",
       "value": null
+    },
+    {
+      "date": "2026-11-01",
+      "value": -0.7322046717235242
     }
   ],
   "sources": [

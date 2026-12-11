@@ -13,7 +13,7 @@
   "transformation": "Official source index level; no transformation",
   "sourceName": "U.S. Bureau of Labor Statistics via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCNS",
-  "retrievedAt": "2026-11-13",
+  "retrievedAt": "2026-12-11",
   "observations": [
     {
       "date": "1913-01-01",
@@ -5478,6 +5478,10 @@
     {
       "date": "2026-10-01",
       "value": 337.511
+    },
+    {
+      "date": "2026-11-01",
+      "value": 336.04
     }
   ]
 }
