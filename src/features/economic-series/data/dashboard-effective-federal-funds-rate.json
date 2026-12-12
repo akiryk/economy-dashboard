@@ -13,7 +13,7 @@
   "transformation": "Provider-published daily value",
   "sourceName": "Board of Governors of the Federal Reserve System via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/DFF",
-  "retrievedAt": "2026-12-11",
+  "retrievedAt": "2026-12-12",
   "observations": [
     {
       "date": "1954-07-01",
@@ -105854,6 +105854,10 @@
     {
       "date": "2026-12-09",
       "value": 3.89
+    },
+    {
+      "date": "2026-12-10",
+      "value": 4.14
     }
   ]
 }
