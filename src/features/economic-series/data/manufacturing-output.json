@@ -13,7 +13,7 @@
   "transformation": "Provider-published real-output index",
   "sourceName": "Board of Governors of the Federal Reserve System via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/IPMAN",
-  "retrievedAt": "2026-11-24",
+  "retrievedAt": "2026-12-16",
   "observations": [
     {
       "date": "1972-01-01",
@@ -2629,23 +2629,27 @@
     },
     {
       "date": "2026-06-01",
-      "value": 101.4781
+      "value": 101.4252
     },
     {
       "date": "2026-07-01",
-      "value": 101.5611
+      "value": 101.5768
     },
     {
       "date": "2026-08-01",
-      "value": 101.2025
+      "value": 101.3607
     },
     {
       "date": "2026-09-01",
-      "value": 101.4384
+      "value": 101.6887
     },
     {
       "date": "2026-10-01",
-      "value": 101.7173
+      "value": 102.1003
+    },
+    {
+      "date": "2026-11-01",
+      "value": 101.9088
     }
   ]
 }
