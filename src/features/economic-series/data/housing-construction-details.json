@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-11-25",
+  "retrievedAt": "2026-12-17",
   "regions": [
     {
       "date": "2015-01-01",
@@ -983,17 +983,24 @@
     },
     {
       "date": "2026-09-01",
-      "northeast": 120,
-      "midwest": 161,
-      "south": 676,
+      "northeast": 114,
+      "midwest": 160,
+      "south": 689,
       "west": 234
     },
     {
       "date": "2026-10-01",
-      "northeast": 95,
-      "midwest": 239,
-      "south": 747,
-      "west": 228
+      "northeast": 107,
+      "midwest": 226,
+      "south": 726,
+      "west": 223
+    },
+    {
+      "date": "2026-11-01",
+      "northeast": 155,
+      "midwest": 197,
+      "south": 561,
+      "west": 278
     }
   ],
   "populations": [
@@ -1566,6 +1573,13 @@
         "singleFamily": 777,
         "twoToFour": 49,
         "fiveOrMore": 471
+      },
+      {
+        "date": "2026-11-01",
+        "total": 1191,
+        "singleFamily": 743,
+        "twoToFour": 52,
+        "fiveOrMore": 396
       }
     ],
     "starts": [
@@ -2047,17 +2061,24 @@
       },
       {
         "date": "2026-09-01",
-        "total": 1191,
-        "singleFamily": 831,
-        "twoToFour": 15,
-        "fiveOrMore": 345
+        "total": 1197,
+        "singleFamily": 833,
+        "twoToFour": 14,
+        "fiveOrMore": 350
       },
       {
         "date": "2026-10-01",
-        "total": 1309,
-        "singleFamily": 864,
-        "twoToFour": 12,
-        "fiveOrMore": 433
+        "total": 1282,
+        "singleFamily": 841,
+        "twoToFour": 14,
+        "fiveOrMore": 427
+      },
+      {
+        "date": "2026-11-01",
+        "total": 1191,
+        "singleFamily": 786,
+        "twoToFour": 16,
+        "fiveOrMore": 389
       }
     ],
     "underConstruction": [
@@ -2539,17 +2560,24 @@
       },
       {
         "date": "2026-09-01",
-        "total": 1273,
-        "singleFamily": 582,
+        "total": 1268,
+        "singleFamily": 581,
         "twoToFour": 17,
-        "fiveOrMore": 674
+        "fiveOrMore": 670
       },
       {
         "date": "2026-10-01",
-        "total": 1272,
-        "singleFamily": 581,
+        "total": 1273,
+        "singleFamily": 580,
         "twoToFour": 17,
-        "fiveOrMore": 674
+        "fiveOrMore": 676
+      },
+      {
+        "date": "2026-11-01",
+        "total": 1285,
+        "singleFamily": 582,
+        "twoToFour": 17,
+        "fiveOrMore": 686
       }
     ],
     "completions": [
@@ -3031,17 +3059,24 @@
       },
       {
         "date": "2026-09-01",
-        "total": 1194,
+        "total": 1202,
         "singleFamily": 847,
-        "twoToFour": 15,
-        "fiveOrMore": 332
+        "twoToFour": 13,
+        "fiveOrMore": 342
       },
       {
         "date": "2026-10-01",
-        "total": 1272,
+        "total": 1266,
         "singleFamily": 900,
         "twoToFour": 10,
-        "fiveOrMore": 362
+        "fiveOrMore": 356
+      },
+      {
+        "date": "2026-11-01",
+        "total": 1109,
+        "singleFamily": 741,
+        "twoToFour": 7,
+        "fiveOrMore": 361
       }
     ]
   }
