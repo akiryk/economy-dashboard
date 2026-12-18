@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-17",
+  "retrievedAt": "2026-12-18",
   "regions": [
     {
       "date": "2015-01-01",
@@ -1041,45 +1041,52 @@
     },
     {
       "year": 2020,
-      "northeast": 57436.027,
-      "midwest": 68979.566,
-      "south": 126473.371,
-      "west": 78689.14
+      "northeast": 57436.694,
+      "midwest": 68979.754,
+      "south": 126470.127,
+      "west": 78691.239
     },
     {
       "year": 2021,
-      "northeast": 57234.503,
-      "midwest": 68867.096,
-      "south": 127380.165,
-      "west": 78618.402
+      "northeast": 57235.432,
+      "midwest": 68850.964,
+      "south": 127398.888,
+      "west": 78614.576
     },
     {
       "year": 2022,
-      "northeast": 57174.375,
-      "midwest": 68872.112,
-      "south": 129066.102,
-      "west": 78883.715
+      "northeast": 57191.487,
+      "midwest": 68855.187,
+      "south": 129078.842,
+      "west": 78870.474
     },
     {
       "year": 2023,
-      "northeast": 57458.539,
-      "midwest": 69132.05,
-      "south": 130894.372,
-      "west": 79270.091
+      "northeast": 57477.101,
+      "midwest": 69094.339,
+      "south": 130959.25,
+      "west": 79223.971
     },
     {
       "year": 2024,
-      "northeast": 57940.522,
-      "midwest": 69518.281,
-      "south": 132662.072,
-      "west": 79882.922
+      "northeast": 57894.089,
+      "midwest": 69470.416,
+      "south": 132827.585,
+      "west": 79811.922
     },
     {
       "year": 2025,
-      "northeast": 58042.054,
-      "midwest": 69762.666,
-      "south": 133833.983,
-      "west": 80146.154
+      "northeast": 57979.26,
+      "midwest": 69705.751,
+      "south": 134015.976,
+      "west": 80085.903
+    },
+    {
+      "year": 2026,
+      "northeast": 57909.862,
+      "midwest": 69767.968,
+      "south": 134549.85,
+      "west": 80067.091
     }
   ],
   "pipeline": {
