@@ -13,20 +13,8 @@
   "transformation": "Provider-published daily value",
   "sourceName": "S&P Dow Jones Indices via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/SP500",
-  "retrievedAt": "2026-12-18",
+  "retrievedAt": "2026-12-21",
   "observations": [
-    {
-      "date": "2016-12-19",
-      "value": 2262.53
-    },
-    {
-      "date": "2016-12-20",
-      "value": 2270.76
-    },
-    {
-      "date": "2016-12-21",
-      "value": 2265.18
-    },
     {
       "date": "2016-12-22",
       "value": 2260.96
@@ -10450,6 +10438,10 @@
     {
       "date": "2026-12-17",
       "value": 7196.6
+    },
+    {
+      "date": "2026-12-18",
+      "value": 7301.33
     }
   ]
 }
