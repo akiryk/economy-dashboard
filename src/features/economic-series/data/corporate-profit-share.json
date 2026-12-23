@@ -13,7 +13,7 @@
   "transformation": "CPATAX divided by GDP multiplied by 100, calculated by the application",
   "sourceName": "U.S. Bureau of Economic Analysis via FRED; ratio calculated by the application",
   "sourceUrl": "https://fred.stlouisfed.org/series/CPATAX",
-  "retrievedAt": "2026-11-25",
+  "retrievedAt": "2026-12-23",
   "observations": [
     {
       "date": "1947-01-01",
@@ -1289,7 +1289,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 12.179729172161727
+      "value": 12.156201109925469
     }
   ],
   "sources": [

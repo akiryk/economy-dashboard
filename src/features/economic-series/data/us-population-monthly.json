@@ -13,7 +13,7 @@
   "transformation": "Level",
   "sourceName": "U.S. Bureau of Economic Analysis via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/POPTHM",
-  "retrievedAt": "2026-11-25",
+  "retrievedAt": "2026-12-23",
   "observations": [
     {
       "date": "1959-01-01",
@@ -3270,6 +3270,10 @@
     {
       "date": "2026-10-01",
       "value": 343190
+    },
+    {
+      "date": "2026-11-01",
+      "value": 343260
     }
   ]
 }

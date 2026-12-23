@@ -13,7 +13,7 @@
   "transformation": "Provider-published Laspeyres constant-quality index; 2005=100",
   "sourceName": "U.S. Census Bureau and HUD Survey of Construction",
   "sourceUrl": "https://www.census.gov/construction/cpi/current.html",
-  "retrievedAt": "2026-11-25",
+  "retrievedAt": "2026-12-23",
   "observations": [
     {
       "date": "1964-01-01",
@@ -3025,11 +3025,15 @@
     },
     {
       "date": "2026-09-01",
-      "value": 201.3
+      "value": 201.9
     },
     {
       "date": "2026-10-01",
-      "value": 202.3
+      "value": 202.1
+    },
+    {
+      "date": "2026-11-01",
+      "value": 203.3
     }
   ]
 }

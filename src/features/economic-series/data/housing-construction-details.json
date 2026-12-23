@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-18",
+  "retrievedAt": "2026-12-23",
   "regions": [
     {
       "date": "2015-01-01",
@@ -1583,10 +1583,10 @@
       },
       {
         "date": "2026-11-01",
-        "total": 1191,
-        "singleFamily": 743,
-        "twoToFour": 52,
-        "fiveOrMore": 396
+        "total": 1214,
+        "singleFamily": 752,
+        "twoToFour": 51,
+        "fiveOrMore": 411
       }
     ],
     "starts": [

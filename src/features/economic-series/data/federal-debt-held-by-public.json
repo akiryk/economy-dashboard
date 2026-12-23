@@ -13,7 +13,7 @@
   "transformation": "Provider-published ratio constructed from debt held by the public and GDP",
   "sourceName": "U.S. Office of Management and Budget, U.S. Department of the Treasury, and Federal Reserve Bank of St. Louis via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/FYGFGDQ188S",
-  "retrievedAt": "2026-12-18",
+  "retrievedAt": "2026-12-23",
   "observations": [
     {
       "date": "1970-01-01",
@@ -921,7 +921,7 @@
     },
     {
       "date": "2026-07-01",
-      "value": 98.15427
+      "value": 98.11983
     }
   ]
 }
