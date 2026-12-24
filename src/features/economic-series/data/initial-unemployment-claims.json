@@ -13,7 +13,7 @@
   "transformation": "Provider-published weekly level",
   "sourceName": "U.S. Employment and Training Administration via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/ICSA",
-  "retrievedAt": "2026-12-17",
+  "retrievedAt": "2026-12-24",
   "observations": [
     {
       "date": "1967-01-07",
@@ -12525,6 +12525,10 @@
     },
     {
       "date": "2026-12-12",
+      "value": 181000
+    },
+    {
+      "date": "2026-12-19",
       "value": 181000
     }
   ]
