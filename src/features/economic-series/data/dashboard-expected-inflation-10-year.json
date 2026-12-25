@@ -13,7 +13,7 @@
   "transformation": "Provider-published daily value",
   "sourceName": "Federal Reserve Bank of St. Louis via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/T10YIE",
-  "retrievedAt": "2026-12-24",
+  "retrievedAt": "2026-12-25",
   "observations": [
     {
       "date": "2003-01-02",
@@ -25033,6 +25033,10 @@
     },
     {
       "date": "2026-12-23",
+      "value": 2.17
+    },
+    {
+      "date": "2026-12-24",
       "value": 2.17
     }
   ]
