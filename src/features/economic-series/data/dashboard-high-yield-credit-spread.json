@@ -13,20 +13,8 @@
   "transformation": "Provider-published daily value",
   "sourceName": "ICE Data Indices, LLC via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-  "retrievedAt": "2026-12-25",
+  "retrievedAt": "2026-12-28",
   "observations": [
-    {
-      "date": "2023-12-26",
-      "value": 3.37
-    },
-    {
-      "date": "2023-12-27",
-      "value": 3.34
-    },
-    {
-      "date": "2023-12-28",
-      "value": 3.32
-    },
     {
       "date": "2023-12-29",
       "value": 3.34
@@ -3186,6 +3174,10 @@
     {
       "date": "2026-12-23",
       "value": 3.55
+    },
+    {
+      "date": "2026-12-24",
+      "value": 3.53
     }
   ]
 }
