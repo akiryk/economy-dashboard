@@ -13,7 +13,7 @@
   "transformation": "Provider-published four-week moving average",
   "sourceName": "U.S. Employment and Training Administration via FRED",
   "sourceUrl": "https://fred.stlouisfed.org/series/IC4WSA",
-  "retrievedAt": "2026-12-24",
+  "retrievedAt": "2026-12-31",
   "observations": [
     {
       "date": "1967-01-28",
@@ -12513,11 +12513,15 @@
     },
     {
       "date": "2026-12-12",
-      "value": 187000
+      "value": 186750
     },
     {
       "date": "2026-12-19",
       "value": 184500
+    },
+    {
+      "date": "2026-12-26",
+      "value": 186250
     }
   ]
 }
